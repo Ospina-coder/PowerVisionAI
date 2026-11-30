@@ -1,0 +1,395 @@
+{
+  "dataset": {
+    "originales": 1150,
+    "validas": 1011,
+    "caracteristicas": 187,
+    "participante": "P01",
+    "validas_por_sesion_y_clase": {
+      "S01": {
+        "energia": 40,
+        "rayos": 32,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      },
+      "S02": {
+        "energia": 7,
+        "rayos": 22,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      },
+      "S03": {
+        "energia": 32,
+        "rayos": 37,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      },
+      "S04": {
+        "energia": 2,
+        "rayos": 14,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      },
+      "S05": {
+        "energia": 37,
+        "rayos": 38,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      }
+    },
+    "manos_detectadas_por_clase": {
+      "energia": {
+        "detectadas": 118,
+        "validas": 118,
+        "proporcion": 1.0
+      },
+      "rayos": {
+        "detectadas": 143,
+        "validas": 143,
+        "proporcion": 1.0
+      },
+      "hielo": {
+        "detectadas": 25,
+        "validas": 225,
+        "proporcion": 0.1111111111111111
+      },
+      "transformacion": {
+        "detectadas": 25,
+        "validas": 225,
+        "proporcion": 0.1111111111111111
+      },
+      "neutral": {
+        "detectadas": 100,
+        "validas": 300,
+        "proporcion": 0.3333333333333333
+      }
+    }
+  },
+  "conjuntos": {
+    "entrenamiento": {
+      "sesiones": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "total": 620,
+      "por_clase": {
+        "energia": 79,
+        "rayos": 91,
+        "hielo": 135,
+        "transformacion": 135,
+        "neutral": 180
+      }
+    },
+    "validacion": {
+      "sesiones": [
+        "S04"
+      ],
+      "total": 166,
+      "por_clase": {
+        "energia": 2,
+        "rayos": 14,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      }
+    },
+    "prueba": {
+      "sesiones": [
+        "S05"
+      ],
+      "total": 225,
+      "por_clase": {
+        "energia": 37,
+        "rayos": 38,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      }
+    }
+  },
+  "seleccion": {
+    "criterio": "F1 macro en S04",
+    "configuraciones": [
+      {
+        "nombre": "Base",
+        "hiperparametros": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_split": 4,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "criterion": "gini",
+          "class_weight": "balanced",
+          "random_state": 42,
+          "n_jobs": -1
+        },
+        "f1_macro_entrenamiento": 0.9922042321459577,
+        "f1_macro_validacion": 0.9610859728506789,
+        "ajuste_segundos": 0.4680246999487281
+      },
+      {
+        "nombre": "Profundidad 12",
+        "hiperparametros": {
+          "n_estimators": 200,
+          "max_depth": 12,
+          "min_samples_split": 4,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "criterion": "gini",
+          "class_weight": "balanced",
+          "random_state": 42,
+          "n_jobs": -1
+        },
+        "f1_macro_entrenamiento": 0.9922042321459577,
+        "f1_macro_validacion": 0.9610859728506789,
+        "ajuste_segundos": 0.43117230001371354
+      },
+      {
+        "nombre": "350 árboles · profundidad 18",
+        "hiperparametros": {
+          "n_estimators": 350,
+          "max_depth": 18,
+          "min_samples_split": 4,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "criterion": "gini",
+          "class_weight": "balanced",
+          "random_state": 42,
+          "n_jobs": -1
+        },
+        "f1_macro_entrenamiento": 0.9922042321459577,
+        "f1_macro_validacion": 0.9610859728506789,
+        "ajuste_segundos": 0.738983100047335
+      }
+    ],
+    "ganadora": "Base"
+  },
+  "entrenamiento_definitivo": {
+    "sesiones": [
+      "S01",
+      "S02",
+      "S03",
+      "S04"
+    ],
+    "muestras": 786,
+    "ajuste_segundos": 0.46904120000544935,
+    "recarga_verificada_en": "S04"
+  },
+  "prueba_final": {
+    "accuracy": 0.9244444444444444,
+    "balanced_accuracy": 0.9322222222222223,
+    "f1_macro": 0.9307386946160097,
+    "f1_weighted": 0.9246372160498997,
+    "por_clase": [
+      {
+        "clase": "energia",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 37
+      },
+      {
+        "clase": "rayos",
+        "precision": 0.926829268292683,
+        "recall": 1.0,
+        "f1_score": 0.9620253164556962,
+        "support": 38
+      },
+      {
+        "clase": "hielo",
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "f1_score": 0.9285714285714286,
+        "support": 45
+      },
+      {
+        "clase": "transformacion",
+        "precision": 0.8367346938775511,
+        "recall": 0.9111111111111111,
+        "f1_score": 0.8723404255319149,
+        "support": 45
+      },
+      {
+        "clase": "neutral",
+        "precision": 0.8983050847457628,
+        "recall": 0.8833333333333333,
+        "f1_score": 0.8907563025210085,
+        "support": 60
+      }
+    ],
+    "matriz_confusion": [
+      [
+        37,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        38,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        39,
+        3,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        41,
+        3
+      ],
+      [
+        0,
+        2,
+        0,
+        5,
+        53
+      ]
+    ],
+    "orden_matriz": [
+      "energia",
+      "rayos",
+      "hielo",
+      "transformacion",
+      "neutral"
+    ],
+    "prediccion_promedio_ms_por_muestra_en_lote": 0.33752488903701305,
+    "cobertura_preprocesamiento": {
+      "originales": 230,
+      "validas": 225,
+      "descartadas": 5,
+      "proporcion": 0.9782608695652174,
+      "originales_por_clase": {
+        "energia": 40,
+        "rayos": 40,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      },
+      "validas_por_clase": {
+        "energia": 37,
+        "rayos": 38,
+        "hielo": 45,
+        "transformacion": 45,
+        "neutral": 60
+      }
+    },
+    "confusiones": [
+      {
+        "real": "neutral",
+        "predicha": "transformacion",
+        "cantidad": 5
+      },
+      {
+        "real": "hielo",
+        "predicha": "transformacion",
+        "cantidad": 3
+      },
+      {
+        "real": "hielo",
+        "predicha": "neutral",
+        "cantidad": 3
+      },
+      {
+        "real": "transformacion",
+        "predicha": "neutral",
+        "cantidad": 3
+      },
+      {
+        "real": "neutral",
+        "predicha": "rayos",
+        "cantidad": 2
+      },
+      {
+        "real": "transformacion",
+        "predicha": "rayos",
+        "cantidad": 1
+      }
+    ],
+    "ejemplos": [
+      "transformacion_P01_S05_SUP_0001.jpg",
+      "neutral_P01_S05_SUP_0002.jpg",
+      "transformacion_P01_S05_SUP_0005.jpg",
+      "hielo_P01_S05_SUP_0001.jpg",
+      "energia_P01_S05_0003.jpg",
+      "rayos_P01_S05_0008.jpg",
+      "transformacion_P01_S05_0001.jpg",
+      "hielo_P01_S05_0036.jpg"
+    ]
+  },
+  "importancia_principales": [
+    {
+      "caracteristica": "rostro_boca_apertura",
+      "importancia": 0.06388934289184064
+    },
+    {
+      "caracteristica": "rostro_boca_ancho",
+      "importancia": 0.0555550420125292
+    },
+    {
+      "caracteristica": "rostro_boca_apertura_ancho",
+      "importancia": 0.052399560171947517
+    },
+    {
+      "caracteristica": "rostro_boca_apertura_lateral_media",
+      "importancia": 0.04947151807051192
+    },
+    {
+      "caracteristica": "rostro_labios_altura_ancho",
+      "importancia": 0.04847847033039007
+    },
+    {
+      "caracteristica": "mano_1_index_sien_a",
+      "importancia": 0.03760263279729881
+    },
+    {
+      "caracteristica": "rostro_labio_superior_grosor",
+      "importancia": 0.0320320322536533
+    },
+    {
+      "caracteristica": "rostro_boca_comisuras_altura",
+      "importancia": 0.03198558237370931
+    },
+    {
+      "caracteristica": "mano_1_middle_sien_a",
+      "importancia": 0.029889773231776592
+    },
+    {
+      "caracteristica": "mano_1_p04_x",
+      "importancia": 0.028207996148971987
+    },
+    {
+      "caracteristica": "mano_1_p06_x",
+      "importancia": 0.02633947630509153
+    },
+    {
+      "caracteristica": "mano_1_p15_x",
+      "importancia": 0.02614252487496145
+    },
+    {
+      "caracteristica": "mano_1_p11_x",
+      "importancia": 0.02484173599686497
+    },
+    {
+      "caracteristica": "rostro_labio_inferior_grosor",
+      "importancia": 0.021728163650117184
+    },
+    {
+      "caracteristica": "mano_1_p10_x",
+      "importancia": 0.02140218188630586
+    }
+  ]
+}

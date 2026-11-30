@@ -1,0 +1,167 @@
+{
+  "imagenes_originales": 1150,
+  "imagenes_validas": 1011,
+  "imagenes_descartadas": 139,
+  "originales_por_clase": {
+    "energia": 200,
+    "hielo": 225,
+    "neutral": 300,
+    "rayos": 200,
+    "transformacion": 225
+  },
+  "validas_por_clase": {
+    "energia": 118,
+    "rayos": 143,
+    "hielo": 225,
+    "transformacion": 225,
+    "neutral": 300
+  },
+  "descartadas_por_clase": {
+    "energia": 82,
+    "rayos": 57,
+    "hielo": 0,
+    "transformacion": 0,
+    "neutral": 0
+  },
+  "validas_por_sesion": {
+    "S01": 222,
+    "S02": 179,
+    "S03": 219,
+    "S04": 166,
+    "S05": 225
+  },
+  "numero_caracteristicas": 187,
+  "detecciones": {
+    "evaluadas": 1150,
+    "con_manos": 411,
+    "con_rostro": 1150,
+    "con_manos_y_rostro": 411,
+    "sin_manos_ni_rostro": 0
+  },
+  "detecciones_por_clase_antes_del_filtro": {
+    "energia": {
+      "evaluadas": 200,
+      "con_manos": 118,
+      "con_rostro": 200,
+      "con_manos_y_rostro": 118,
+      "sin_manos_ni_rostro": 0
+    },
+    "rayos": {
+      "evaluadas": 200,
+      "con_manos": 143,
+      "con_rostro": 200,
+      "con_manos_y_rostro": 143,
+      "sin_manos_ni_rostro": 0
+    },
+    "hielo": {
+      "evaluadas": 225,
+      "con_manos": 25,
+      "con_rostro": 225,
+      "con_manos_y_rostro": 25,
+      "sin_manos_ni_rostro": 0
+    },
+    "transformacion": {
+      "evaluadas": 225,
+      "con_manos": 25,
+      "con_rostro": 225,
+      "con_manos_y_rostro": 25,
+      "sin_manos_ni_rostro": 0
+    },
+    "neutral": {
+      "evaluadas": 300,
+      "con_manos": 100,
+      "con_rostro": 300,
+      "con_manos_y_rostro": 100,
+      "sin_manos_ni_rostro": 0
+    }
+  },
+  "detecciones_por_clase_en_validas": {
+    "energia": {
+      "evaluadas": 118,
+      "con_manos": 118,
+      "con_rostro": 118,
+      "con_manos_y_rostro": 118,
+      "sin_manos_ni_rostro": 0
+    },
+    "rayos": {
+      "evaluadas": 143,
+      "con_manos": 143,
+      "con_rostro": 143,
+      "con_manos_y_rostro": 143,
+      "sin_manos_ni_rostro": 0
+    },
+    "hielo": {
+      "evaluadas": 225,
+      "con_manos": 25,
+      "con_rostro": 225,
+      "con_manos_y_rostro": 25,
+      "sin_manos_ni_rostro": 0
+    },
+    "transformacion": {
+      "evaluadas": 225,
+      "con_manos": 25,
+      "con_rostro": 225,
+      "con_manos_y_rostro": 25,
+      "sin_manos_ni_rostro": 0
+    },
+    "neutral": {
+      "evaluadas": 300,
+      "con_manos": 100,
+      "con_rostro": 300,
+      "con_manos_y_rostro": 100,
+      "sin_manos_ni_rostro": 0
+    }
+  },
+  "filtrado": {
+    "descartadas_por_deteccion_insuficiente": {
+      "energia": 82,
+      "rayos": 57,
+      "hielo": 0,
+      "transformacion": 0,
+      "neutral": 0
+    },
+    "tasa_valida_por_clase": {
+      "energia": 0.59,
+      "rayos": 0.715,
+      "hielo": 1.0,
+      "transformacion": 1.0,
+      "neutral": 1.0
+    },
+    "riesgo": "El filtro exige detecciones distintas según la clase. Condiciona la presencia de manos o rostro en las filas válidas, puede acentuar diferencias por calidad de imagen y producir atajos para el modelo. Las tablas permiten comparar la presencia antes y después del filtro."
+  },
+  "errores": {
+    "motivos_de_descarte": {
+      "falta_mano": 139
+    },
+    "rutas_en_metadata_sin_imagen": [],
+    "rutas_duplicadas_en_metadata": [],
+    "evidencias": {}
+  },
+  "evidencias": {
+    "energia": {
+      "archivo": "results/comparacion_energia.jpg",
+      "original": "dataset/raw/energia/energia_P01_S01_0001.jpg",
+      "imagen_valida": true
+    },
+    "hielo": {
+      "archivo": "results/comparacion_hielo.jpg",
+      "original": "dataset/raw/hielo/hielo_P01_S01_SUP_0001.jpg",
+      "imagen_valida": true
+    },
+    "neutral": {
+      "archivo": "results/comparacion_neutral.jpg",
+      "original": "dataset/raw/neutral/neutral_P01_S01_SUP_0001.jpg",
+      "imagen_valida": true
+    },
+    "rayos": {
+      "archivo": "results/comparacion_rayos.jpg",
+      "original": "dataset/raw/rayos/rayos_P01_S01_0001.jpg",
+      "imagen_valida": true
+    },
+    "transformacion": {
+      "archivo": "results/comparacion_transformacion.jpg",
+      "original": "dataset/raw/transformacion/transformacion_P01_S01_SUP_0002.jpg",
+      "imagen_valida": true
+    }
+  }
+}

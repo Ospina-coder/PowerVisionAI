@@ -1,0 +1,14 @@
+.venv/
+
+# Cachés y archivos temporales de ejecución
+__pycache__/
+*.py[cod]
+*.tmp
+*.part
+.captura.lock
+
+# Fotografías, metadatos de captura y evidencias con el rostro del participante
+/dataset/raw/
+/results/comparacion_*.jpg
+/results/prediction_examples.jpg
+/results/demo/
